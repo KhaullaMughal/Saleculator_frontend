@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Marcellus&family=Saira:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Share+Tech&display=swap');
+
+
+
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  width: 100%;
+  background-color: rgb(216, 209, 209);
+  font-family: "Anton", sans-serif;
+  
+}
+#title h1{
+  text-align: center;
+  margin-top: 20px;
+  font-size: 2.5rem;
+  background-color: orange;
+  background: linear-gradient(90deg,rgb(211, 117, 40) 0%, rgba(224, 145, 65, 1) 50%, rgb(140, 73, 34) 100%);
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+}
+.header{
+  display: flex;
+  justify-content: center;  
+  align-items: center;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+.btn-row{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+form input[type = "text"]{
+  width: 100%;
+  padding: 10px;
+  background-color: blue;
+  margin-top: 5px;
+  border: none;
+  
+}
+
+form input[type = "button"]{
+  /* width: 31.7%; */
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 1.2rem;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+form input[type = "button"]:hover{
+  background-color: rgb(56, 54, 54);
+}
+form input[id= "ok"]{
+   grid-column: span 2;
+}
+
+.container a, p{
+  text-decoration: none;
+  color: black;
+  font-size: 1rem;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 500;
+  text-align: center;
+}
+
+.container a:hover{
+  text-decoration: underline;
+}
+.btns button{
+  padding: 10px;
+  margin: 5px;
+  font-size: 1.2rem;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-family: 'Courier New', Courier, monospace;
+}
+.btns button span{
+  text-decoration: underline white;
+}
+.btns button i{
+  font-size: 1rem;
+  margin-right: 5px;
+}
